@@ -77,6 +77,7 @@ cask "ghostty"
 
 cask "appcleaner"                              # [personal]
 cask "rectangle"
+cask "hiddenbar"                           # hide menu bar icons
 
 ############################################
 # Media                                    [personal]
@@ -98,7 +99,6 @@ cask "surfshark"
 mas "Xcode", id: 497799835
 mas "WhatsApp", id: 310633997                  # [personal]
 mas "The Unarchiver", id: 425424353
-mas "Hidden Bar", id: 1452453066
 mas "WidgetWall", id: 1618466427
 mas "CleanMyKeyboard", id: 6468120888
 mas "Brother iPrint&Scan", id: 1193539993

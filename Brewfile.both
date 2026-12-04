@@ -111,6 +111,7 @@ cask "surfshark"
 
 cask "megasync"        # MEGA cloud storage client
 cask "stats"                               # system monitor in menu bar
+cask "hiddenbar"                           # hide menu bar icons
 
 ############################################
 # Communication
@@ -121,7 +122,6 @@ cask "stats"                               # system monitor in menu bar
 # Mac App Store Applications
 ############################################
 
-mas "Hidden Bar", id: 1452453066
 mas "WidgetWall", id: 1618466427
 mas "CleanMyKeyboard", id: 6468120888
 mas "Brother iPrint&Scan", id: 1193539993
